@@ -233,3 +233,24 @@ body{text-rendering:optimizeLegibility}
 .card .more{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase}
 .site-footer nav{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase}
 @media(max-width:860px){.nav .links{font:400 40px/1.1 var(--serif);letter-spacing:-.5px;text-transform:none}}
+
+/* Be „našlaičių“: antraštės subalansuotos, paskutinis žodis neliks vienas */
+h1,h2,h3,.lbl,.quote p,.about .text p.lead{text-wrap:balance}
+p,li,.sub{text-wrap:pretty}
+
+/* Mokymų skyrius tamsus, kaip visa svetainė */
+.light{background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 30%,var(--bg2) 100%);color:var(--text);border-top:1px solid var(--line)}
+.light .chap{color:var(--dim)}
+.light .sec-head h2 em{color:var(--green)}
+.light .sec-head .intro{color:var(--muted)}
+.light .card{background:rgba(13,24,28,.55);border-color:var(--line2);color:var(--text)}
+.light .card:hover{border-color:var(--orange);background:rgba(13,24,28,.85)}
+.light .card .top{color:var(--green)}
+.light .card p{color:var(--muted)}
+.light .card .row{border-color:var(--line)}
+.light .card .row span:first-child{color:var(--dim)}
+.light .card .more{color:var(--mint)}
+.light .note{color:var(--dim)}
+.light .btn[style]{color:var(--orange)!important;border-color:var(--orange)!important}
+.light .filters button{border-color:var(--line2);color:var(--muted)}
+.light .filters button[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
