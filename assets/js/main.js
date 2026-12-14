@@ -40,14 +40,18 @@
         sx: (r() * 2 - 1) * 1.9, sy: (r() * 2 - 1) * 1.2, sz: r() * 2 - 1,
         d: r() * 1.2, o: r() < .07, s: .6 + r() * 1.4 });
     }
-    const size = () => { W = c.clientWidth; H = c.clientHeight; c.width = W * D; c.height = H * D; x.setTransform(D, 0, 0, D, 0, 0); };
-    addEventListener('resize', size); size();
+    let mcy = 0, mR = 0;
+    const size = () => { W = c.clientWidth; H = c.clientHeight;
+      // Mobiliajame: debesis telpa tarp teksto ir programos kortelės
+      const hb = c.getBoundingClientRect().top, cp = document.querySelector('.hero-copy'), sp = document.querySelector('.hero .spec');
+      if (cp && sp) { const top = cp.getBoundingClientRect().bottom - hb, bot = sp.getBoundingClientRect().top - hb; mcy = (top + bot) / 2; mR = Math.min(W * .36, (bot - top) / 2 / 1.2); } c.width = W * D; c.height = H * D; x.setTransform(D, 0, 0, D, 0, 0); };
+    addEventListener('resize', size); size(); document.fonts && document.fonts.ready.then(size);
     new IntersectionObserver(e => { visible = e[0].isIntersecting; if (visible && !reduce) requestAnimationFrame(frame); }).observe(c);
     const ease = u => u < 0 ? 0 : u > 1 ? 1 : 1 - Math.pow(1 - u, 3);
     function frame(now) {
       const t = reduce ? 99 : (now - t0) / 1000 + (location.search.includes('shot') ? 20 : 0);
       x.clearRect(0, 0, W, H);
-      const mob = W < 640, cx = mob ? W * .5 : W * .68, cy = mob ? H * .62 : H * .44, R = mob ? W * .36 : Math.min(W, H) * .30;
+      const mob = W < 640, cx = mob ? W * .5 : W * .68, cy = mob ? (mcy || H * .62) : H * .44, R = mob ? (mR || W * .36) : Math.min(W, H) * .30;
       const a = t * .12, ca = Math.cos(a), sa = Math.sin(a);
       const gk = ease((t - 1.2) / 2.5), g = x.createRadialGradient(cx, cy, 0, cx, cy, R * .9);
       g.addColorStop(0, `rgba(224,138,60,${.38 * gk})`); g.addColorStop(1, 'rgba(224,138,60,0)');
