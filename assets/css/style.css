@@ -273,3 +273,10 @@ p,li,.sub{text-wrap:pretty}
 .cta p{margin-bottom:48px}
 .side p{margin:0 0 22px}
 .sec-head{margin-bottom:80px}
+
+/* Logotipas 4a su šūkiu šalia */
+.nav .logo{display:flex;align-items:center;gap:18px}
+.nav .logo img{width:auto;height:56px;margin-left:-14px}
+.logo-tag{font:400 10px/1.6 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--dim);white-space:nowrap;padding-left:18px;border-left:1px solid var(--line2)}
+.site-footer img{width:auto;height:40px}
+@media(max-width:640px){.nav .logo{gap:12px}.nav .logo img{height:44px;margin-left:-11px}.logo-tag{font-size:8.5px;letter-spacing:.12em;padding-left:12px}}
