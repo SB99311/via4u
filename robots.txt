@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://via4u.lt/sitemap.xml

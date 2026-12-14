@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Užklausa · Via4U</title>
+<meta name="description" content="Papasakokite apie savo komandą ir gaukite mokymų pasiūlymą per dvi darbo dienas.">
+<meta property="og:title" content="Užklausa · Via4U">
+<meta property="og:description" content="Papasakokite apie savo komandą ir gaukite mokymų pasiūlymą per dvi darbo dienas.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://via4u.lt/">
+<meta name="theme-color" content="#0D181C">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#turinys">Pereiti prie turinio</a>
+<header class="page-hero">
+  <nav class="nav" aria-label="Pagrindinis meniu">
+  <a class="logo" href="index.html" aria-label="Via4U pradžia"><img src="assets/img/logo.svg" alt="Via4U" width="200" height="44"></a>
+  <div class="links"><a href="mokymai.html">Mokymai</a><a href="index.html#kaip">Kaip dirbame</a><a href="apie.html">Apie</a><a href="kontaktai.html" aria-current="page">Kontaktai</a></div>
+  <a class="btn cta-btn" href="kontaktai.html">Užklausa</a>
+  <button class="burger" aria-label="Meniu" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+
+  <div class="wrap" id="turinys">
+    <div class="lbl">Užklausa</div>
+    <h1>Ką Jūsų komanda norėtų daryti <em>dar geriau?</em></h1>
+    <p>Užpildykite formą. Atsakysime per dvi darbo dienas ir pasiūlysime, nuo ko pradėti.</p>
+  </div>
+</header>
+<main>
+<section>
+  <div class="wrap form-grid">
+    <!-- action="#": formos gavėjas dar nenustatytas (pvz. Formspree ar Netlify Forms). -->
+    <form id="uzklausos-forma" action="#" method="POST">
+      <div class="field"><label for="vardas">Vardas, pavardė</label><input id="vardas" name="vardas" autocomplete="name" required></div>
+      <div class="field"><label for="imone">Organizacija</label><input id="imone" name="organizacija" autocomplete="organization" required></div>
+      <div class="field"><label for="pastas">El. paštas</label><input id="pastas" name="el_pastas" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="tel">Telefonas</label><input id="tel" name="telefonas" type="tel" autocomplete="tel"></div>
+      <div class="field"><label for="dydis">Komandos dydis</label><select id="dydis" name="komandos_dydis"><option>Iki 10 žmonių</option><option>10–25 žmonės</option><option>25–50 žmonių</option><option>Daugiau nei 50</option></select></div>
+      <div class="field"><label for="formatas">Formatas</label><select id="formatas" name="formatas"><option>Gyvai</option><option>Nuotoliu</option><option>Dar nežinome</option></select></div>
+      <div class="field full"><label>Dominančios temos</label><div class="checks"><label><input type="checkbox" name="temos" value="Komunikacija komandoje">Komunikacija komandoje</label><label><input type="checkbox" name="temos" value="Bendradarbiavimas">Bendradarbiavimas</label><label><input type="checkbox" name="temos" value="Lyderystė kasdien">Lyderystė kasdien</label><label><input type="checkbox" name="temos" value="Grįžtamasis ryšys">Grįžtamasis ryšys</label><label><input type="checkbox" name="temos" value="Pokyčiai be streso">Pokyčiai be streso</label><label><input type="checkbox" name="temos" value="Efektyvūs susitikimai">Efektyvūs susitikimai</label></div></div>
+      <div class="field full"><label for="zinute">Papasakokite apie komandą</label><textarea id="zinute" name="zinute" placeholder="Ką komanda jau daro gerai? Ką norėtų daryti dar geriau?"></textarea></div>
+      <label class="consent"><input type="checkbox" required> Sutinku, kad mano duomenys būtų naudojami tik atsakyti į šią užklausą.</label>
+      <div><button class="btn fill" type="submit">Siųsti užklausą →</button></div>
+      <div class="form-msg" role="status"></div>
+    </form>
+    <aside class="side">
+      <div class="spec"><h2><span>Kas toliau</span><span>01–03</span></h2>
+        <div class="row"><span>01</span><span>Atsakome per 2 darbo dienas</span></div>
+        <div class="row"><span>02</span><span>Trumpas pokalbis apie komandą</span></div>
+        <div class="row"><span>03</span><span>Programos pasiūlymas</span></div>
+      </div>
+      <p style="margin-top:30px">Norite parašyti tiesiogiai?<br><a href="mailto:info@via4u.lt" style="color:var(--orange)">info@via4u.lt</a></p>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <a href="index.html"><img src="assets/img/logo.svg" alt="Via4U" width="120" height="26"></a>
+  <nav aria-label="Apačios meniu"><a href="mokymai.html">Mokymai</a><a href="apie.html">Apie</a><a href="kontaktai.html">Kontaktai</a></nav>
+  <span>© 2026 Via4U · Mokymai, pritaikyti Jūsų komandai</span>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
