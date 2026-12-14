@@ -224,3 +224,12 @@ body{text-rendering:optimizeLegibility}
 .hero .sub{font-size:19px;color:#C9D3CF}
 .card p{font-weight:400;line-height:1.65}
 @media(max-width:640px){.hero h1{font-size:46px}.sec-head h2{font-size:40px}.cta h2,.page-hero h1{font-size:44px}.stage .no{font-size:60px}.stage h3{font-size:30px}}
+
+/* Meniu ir mygtukai: Geist Mono, didžiosios raidės */
+.nav .links{font:500 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;gap:40px}
+.nav .links a{padding:6px 0}
+.nav .links a[aria-current]{box-shadow:0 2px 0 var(--orange);color:#fff}
+.btn{font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:15px 24px}
+.card .more{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.site-footer nav{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:860px){.nav .links{font:400 40px/1.1 var(--serif);letter-spacing:-.5px;text-transform:none}}
